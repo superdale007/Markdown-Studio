@@ -47,7 +47,7 @@ For scanned PDFs, open **Settings → Install free OCR reader** (or run `pip ins
 
 **Seeing a security warning the first time?** Markdown Studio isn't code-signed yet.
 - **Windows:** "Windows protected your PC" → click **More info**, then **Run anyway**.
-- **Mac:** right-click the file and choose **Open**.
+- **Mac:** try to open it once, then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. (On macOS 14 Sonoma or older, you can also right-click the file and choose **Open**.)
 - **Mac and Linux:** you may also need to run `chmod +x markdown-studio-*` in Terminal.
 
 ## Privacy
