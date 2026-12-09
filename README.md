@@ -84,4 +84,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Support
 
-Markdown Studio is made by **DDID: [DaleDumbsITDown.com](https://daledumbsitdown.com)**. If it saves you time, you can buy me a coffee (or a Red Bull) on [Ko-fi](https://ko-fi.com/superdale) or via [PayPal @dalemeredith](https://paypal.me/dalemeredith).
+Markdown Studio is made by **DDID: [DaleDumbsITDown.com](https://daledumbsitdown.com)**. If it saves you time, you can buy me an Energy Drink on [Ko-fi](https://ko-fi.com/superdale) or via [PayPal @dalemeredith](https://paypal.me/dalemeredith).
